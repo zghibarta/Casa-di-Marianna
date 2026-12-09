@@ -1,6 +1,6 @@
 # CLAUDE.md – Casa di Marianna
 
-Site-ul casadimarianna.com: Next.js 15 (App Router), React 19, TypeScript, Tailwind 3, shadcn/ui, pnpm, găzduit pe Vercel. Interfața este în limba română.
+Site-ul casadimarianna.com: Next.js 16 (App Router, Turbopack), React 19, TypeScript, Tailwind 3, shadcn/ui, pnpm, găzduit pe Vercel. Interfața este în limba română.
 
 ## Sarcina curentă: aplicația de evaluare nutrițională (`/evaluare`)
 
@@ -33,6 +33,6 @@ Faza 2 (bază de date UE, panoul Marianei, autentificare) și Faza 3 (AI pe serv
 - Nu numi produse Forever Living în aplicație.
 - Nu folosi termeni nedovediți științific („detoxifiere”). Ton blând, fără culpabilizare (abordare anti-dietă).
 - Folosește componentele shadcn/ui existente din `components/ui` și stilul site-ului.
-- Rulează `pnpm test` și `pnpm build` înainte de fiecare commit; ambele trebuie să treacă.
+- Rulează `pnpm lint`, `pnpm typecheck`, `pnpm test` și `pnpm build` înainte de fiecare commit; ambele trebuie să treacă.
 - Commit-uri mici, mesaje clare. Lucrezi pe ramura `evaluare`; la final deschide un **Pull Request draft** spre `main`. Nu face merge.
 - Dacă o formulă din `plan.md` e ambiguă sau contrazice testele, oprește-te și întreabă, nu ghici.
